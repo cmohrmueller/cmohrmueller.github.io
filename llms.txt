@@ -11,8 +11,8 @@ Also written Clemens Müller. ORCID: 0000-0002-3166-2918. Email: c.mueller@ese.e
 
 ## Working papers
 
-- [The Missing Female Inventors: Family Formation and the Gender Gap in Innovation](https://clemensmueller.org/papers/missing-female-inventors/): Childbirth causes lasting declines in women’s patenting, while fatherhood has little effect. Working paper using German administrative and European patent data.
-- [Gender Differences in University Dropout After Failing Math: Evidence from a Regression Discontinuity Design](https://clemensmueller.org/papers/failing-math-university-dropout/): Male students who narrowly fail their first university math exam are 18 percentage points more likely than female students to leave without a degree. Working paper.
+- [The Missing Female Inventors: Family Formation and the Gender Gap in Innovation](https://clemensmueller.org/papers/missing-female-inventors/): Childbirth causes lasting declines in women’s patenting, while fatherhood has little effect. Working paper using German administrative and European patent data. Previously circulated as “Innovation and Motherhood”.
+- [Gender Differences in University Dropout After Failing Math: Evidence from a Regression Discontinuity Design](https://clemensmueller.org/papers/failing-math-university-dropout/): Male students who narrowly fail their first university math exam are 18 percentage points more likely than female students to leave without a degree. Working paper. Previously circulated as “Gender Differences in Educational Attainment After Failing Math: Evidence from a Regression Discontinuity Design”.
 - [Angels and Demons: The Negative Effect of Employees’ Angel Investments on Corporate Innovation](https://clemensmueller.org/papers/angel-investors-corporate-innovation/): Employers produce less innovation when their employees personally invest in start-ups as angel investors. Working paper with US data by Kundu and Mueller.
 
 ## About
