@@ -1,0 +1,21 @@
+# Clemens Mueller
+
+> Clemens Mueller is Assistant Professor of Finance at Erasmus School of Economics, Rotterdam. Research on innovation, labor and entrepreneurial finance.
+
+Also written Clemens Müller. ORCID: 0000-0002-3166-2918. Email: c.mueller@ese.eur.nl
+
+## Publications
+
+- [Non-Compete Agreements and Labor Allocation Across Product Markets](https://clemensmueller.org/papers/non-compete-agreements/): When non-compete agreements become easier to enforce, inventors move to more distant industries and are less productive afterwards. Review of Finance, 2026.
+- [High-End IPO Prices](https://clemensmueller.org/papers/high-end-ipo-prices/): IPOs priced exactly at the high end of the pricing range have higher first-day returns than IPOs priced just below or above it. Review of Finance, 2026.
+
+## Working papers
+
+- [The Missing Female Inventors: Family Formation and the Gender Gap in Innovation](https://clemensmueller.org/papers/missing-female-inventors/): Childbirth causes lasting declines in women’s patenting, while fatherhood has little effect. Working paper using German administrative and European patent data.
+- [Gender Differences in University Dropout After Failing Math: Evidence from a Regression Discontinuity Design](https://clemensmueller.org/papers/failing-math-university-dropout/): Male students who narrowly fail their first university math exam are 18 percentage points more likely than female students to leave without a degree. Working paper.
+- [Angels and Demons: The Negative Effect of Employees’ Angel Investments on Corporate Innovation](https://clemensmueller.org/papers/angel-investors-corporate-innovation/): Employers produce less innovation when their employees personally invest in start-ups as angel investors. Working paper with US data by Kundu and Mueller.
+
+## About
+
+- [CV](https://clemensmueller.org/cv/)
+- [Teaching and thesis supervision](https://clemensmueller.org/teaching/)
